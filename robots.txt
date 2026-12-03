@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://contabilitasud.github.io/sitemap.xml
